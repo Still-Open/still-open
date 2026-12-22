@@ -28,13 +28,13 @@ Still Open brings together calls for papers, funding, schools and academic posit
 
 | | Open now |
 |---|---:|
-| [Conferences and workshops](https://stillopen.org/) | 1,225 |
-| [Journal special issues and edited books](https://stillopen.org/journals) | 741 |
-| [Grants, fellowships and scholarships](https://stillopen.org/funding) | 410 |
-| [Summer and winter schools](https://stillopen.org/schools) | 218 |
-| [PhD, postdoc and other positions](https://stillopen.org/positions) | 3,553 |
+| [Conferences and workshops](https://stillopen.org/) | more than 1,300 |
+| [Journal special issues and edited books](https://stillopen.org/journals) | more than 800 |
+| [Grants, fellowships and scholarships](https://stillopen.org/funding) | more than 400 |
+| [Summer and winter schools](https://stillopen.org/schools) | more than 250 |
+| [PhD, postdoc and other positions](https://stillopen.org/positions) | more than 4,000 |
 
-Numbers from the site on 22 December 2026, when it read 258 sources. [Statistics](https://stillopen.org/stats) has the current ones and the [list of sources](https://stillopen.org/stats#sources).
+Numbers from December 2026, rounded down. The site reads more than 250 sources. [Statistics](https://stillopen.org/stats) has the current numbers and the [list of sources](https://stillopen.org/stats#sources).
 
 ## What you can do
 
