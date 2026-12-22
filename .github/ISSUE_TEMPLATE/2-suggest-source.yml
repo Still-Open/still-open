@@ -1,0 +1,35 @@
+name: Suggest a source
+description: A society, research center, funder or listing that regularly announces calls.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Please check first that it is not already in the
+        [list of sources](https://stillopen.org/stats#sources).
+        For a single call, use [Suggest](https://stillopen.org/suggest) instead.
+  - type: input
+    id: url
+    attributes:
+      label: Address of the page where the calls appear
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What does it announce?
+      multiple: true
+      options:
+        - Conferences
+        - Journal and book calls
+        - Funding
+        - Schools
+        - Positions
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else we should know?
+      description: For example, the field, the language, or whether you work there.

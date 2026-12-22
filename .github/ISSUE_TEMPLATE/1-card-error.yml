@@ -1,0 +1,30 @@
+name: Something is wrong on a card or a page
+description: A wrong date, fee, place or link, a closed call shown as open, or a page that does not work.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Please leave out personal details.
+  - type: input
+    id: link
+    attributes:
+      label: Link to the card or page on Still Open
+      placeholder: https://stillopen.org/call-...
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong, and what should it say?
+    validations:
+      required: true
+  - type: input
+    id: official
+    attributes:
+      label: Official page that shows the right information
+      description: For a wrong card. We correct cards from the organizer's own page.
+  - type: input
+    id: device
+    attributes:
+      label: Browser and device
+      description: Only if a page does not work.

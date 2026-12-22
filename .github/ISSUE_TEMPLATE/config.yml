@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Suggest a call
+    url: https://stillopen.org/suggest
+    about: Send us an open call that is missing from the site.
+  - name: Report a predatory journal or organizer
+    url: https://stillopen.org/suggest#report
+    about: Please send these by email, not in a public issue.
+  - name: Ask about the method or the data
+    url: https://stillopen.org/methodology
+    about: Start with the Methodology page. It ends with the address for questions.
