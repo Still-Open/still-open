@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use the Still Open data, please cite it as below and add the date you downloaded it."
+type: dataset
+title: "Dataset of academic calls"
+authors:
+  - name: "Still Open"
+url: "https://stillopen.org/dataset"
+license: CC-BY-NC-SA-4.0
+preferred-citation:
+  type: data
+  title: "Dataset of academic calls"
+  authors:
+    - name: "Still Open"
+  year: 2026
+  url: "https://stillopen.org/dataset"
