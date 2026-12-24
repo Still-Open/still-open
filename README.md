@@ -50,7 +50,7 @@ Language models from different makers read each call independently, and a value 
 
 In December 2026 we checked 38 new cards by hand, and 230 of 244 values (94%) were right. The sample is small, so always check the organizer's page before you submit or apply.
 
-The [Methodology](https://stillopen.org/methodology) page names the models and explains the principles, the accuracy check and the limits. We do not publish the full recipe.
+The [Methodology](https://stillopen.org/methodology) page explains the principles, the accuracy check and the limits. We do not publish the full recipe.
 
 ## Data
 
